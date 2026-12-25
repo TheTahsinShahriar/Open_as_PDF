@@ -1,49 +1,39 @@
 <div align="center">
 
-<img src="icon.png" alt="Open as PDF" width="200" height="200">
+<img src="icon.png" alt="Open as PDF icon" width="128">
 
 # Open as PDF
 
-**Version 1.0.0**
+*Open any image in Chrome's PDF viewer, in the same tab.*
 
-[![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.google.com/chrome/)
-[![Manifest V3](https://img.shields.io/badge/Manifest-V3-green?style=for-the-badge)](https://developer.chrome.com/docs/extensions/mv3/intro/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
-
-A tiny Chrome extension that adds an **Open as PDF** button to images. Click it to
-open the image in Chrome's native PDF viewer, right in the same page.
+[![Chrome extension](https://img.shields.io/badge/Chrome-Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.google.com/chrome/) [![Version](https://img.shields.io/github/manifest-json/v/TheTahsinShahriar/Open_as_PDF?style=for-the-badge&label=Version)](manifest.json) [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
 </div>
 
+When you open an image in its own tab, an **Open as PDF** button appears in the top right corner. Click it, and the image becomes a one-page PDF in Chrome's own viewer, where you can zoom, print or save it.
 
-## Features
+## Install
 
-- On any image page (`.png`, `.jpg`/`.jpeg`, `.webp`, `.bmp`, `.ico`, `.avif`, `.jxl`,
-  or an image Content-Type), a floating button appears. Click **Open as PDF** → the image is wrapped into a single-page PDF and rendered
-  with Chrome's built-in PDF viewer.
-- You can naviagte backward and forward to switch between the image and the pdf view.
+1. [Download the ZIP](https://github.com/TheTahsinShahriar/Open_as_PDF/archive/refs/heads/main.zip) and unzip it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the folder.
 
-## Installation
+To use it on image files from your computer, open the extension's **Details** and turn on **Allow access to file URLs**.
 
-1. Download extension zip file.
-2. Extract the ZIP file.
-3. Open Chrome and navigate to `chrome://extensions`.
-4. Enable **Developer mode** in the top-right corner.
-5. Click **Load unpacked**.
-6. Select the extracted folder.
+## Use
 
-## Usage
+- Click **Open as PDF** to convert the image.
+- Press the browser's Back and Forward buttons to switch between the image and the PDF.
+- Drag the button to move it to another corner.
 
-1. Open an image in your browser.
-2. Click the **Open as PDF** button in the bottom-right corner.
-3. The image will open in Chrome's native PDF viewer.
+It works with PNG, JPEG, WebP, BMP, ICO, AVIF and JXL, if Chrome can show the image. GIF and SVG are not supported.
 
-## Notes
+## Good to know
 
-- GIFs are left untouched.
-- `.svg` is not supported.
-- Non-JPEG images are re-encoded as JPEG for the PDF.
+- The conversion happens in your browser. The image isn't uploaded.
+- JPEG images from the web go into the PDF unchanged.
+- Other images are saved as JPEG at 92% quality. Transparent areas turn white, and images over 8192 pixels on the longest side are scaled down to that.
 
 ## License
 
-[MIT License](LICENSE)
+[MIT](LICENSE)
